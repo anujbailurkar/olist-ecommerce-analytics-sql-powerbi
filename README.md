@@ -8,7 +8,7 @@ End-to-end data analytics project analyzing ~100,000 real-world Brazilian e-comm
 - **Power BI:** Star Schema data modeling, DAX measures, calculated columns (full Brazilian state names), and interactive executive dashboard.
 
 ## Dashboard Preview
-![Olist Dashboard](dashboard_screenshot.png.png)
+![Olist Dashboard](dashboard_screenshot.png)
 
 ## Key Metrics
 - **Total Orders:** ~96K Delivered (~99K Total)
